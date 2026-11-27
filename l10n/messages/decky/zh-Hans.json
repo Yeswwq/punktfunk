@@ -1,0 +1,184 @@
+{
+	"decky_shortcut_create_failed": "无法创建快捷键",
+	"decky_shortcut_restored_dupes": [
+		{
+			"declarations": [
+				"input count",
+				"local n = count: plural"
+			],
+			"selectors": [
+				"n"
+			],
+			"match": {
+				"n=*": "快捷键已恢复——已删除{count}重复条目"
+			}
+		}
+	],
+	"decky_shortcut_restored": "已恢复返回游戏库的快捷方式",
+	"decky_game_shortcuts_none": "没有要删除的游戏快捷键",
+	"decky_game_shortcuts_removed": [
+		{
+			"declarations": [
+				"input count",
+				"local n = count: plural"
+			],
+			"selectors": [
+				"n"
+			],
+			"match": {
+				"n=*": "删除{count}游戏快捷键"
+			}
+		}
+	],
+	"decky_force_stopped": "停止了串流",
+	"decky_no_stream": "没有流流正在运行",
+	"decky_stream_unreachable": "无法到达串流",
+	"decky_client_unreachable_end": "无法联系到客户端 。",
+	"decky_game_ended": "已结束 {title}。",
+	"decky_end_game_failed": "游戏不能结束。",
+	"decky_host_trusted": "已经信任",
+	"decky_host_needs_access": "需要访问",
+	"decky_host_connect": "连接…",
+	"decky_stream": "串流",
+	"decky_section_client_update": "客户端更新可用",
+	"decky_newer_version": "较新的版本",
+	"decky_section_update": "更新可用",
+	"decky_update_plugin": "插件 v{current} _\\ v{latest}",
+	"decky_update_plugin_client": "插件 v{current} _ v{latest} + 客户端",
+	"decky_update_client_only": "新客户端版本",
+	"decky_update_hint": "安装需要几分钟",
+	"decky_update_button": "更新 Punktfunk",
+	"decky_section_hosts": "主机",
+	"decky_scanning": "正在扫描…",
+	"decky_refresh": "刷新( E)",
+	"decky_problem_not_installed": "未安装",
+	"decky_problem_scan_failed": "无法扫描主机",
+	"decky_problem_outdated": "更新客户端",
+	"decky_problem_not_installed_body": "此面板会启动 Punktfunk 应用，但此设备尚未安装。请在桌面模式中安装。",
+	"decky_problem_scan_failed_body": "扫描时出错——再次刷新。",
+	"decky_problem_outdated_body": "此客户端已经太老了，无法在您的网络中找到主机。已保存的主机仍然工作 。",
+	"decky_scanning_network": "正在扫描您的网络…",
+	"decky_empty_body": "打开以查找并配对。",
+	"decky_open_app": "打开Punktfunk",
+	"decky_open_app_hint": "设置、通过地址添加主机，以及浏览主机的游戏都在这里。",
+	"decky_play_menu": "Steam 游戏菜单中的 Punktfunk",
+	"decky_play_menu_hint": "游戏 Play 按钮旁的 ▾ 会列出拥有它、并显示在 Steam Link 旁边的主机；选择一台后，Play 会变成 Stream。",
+	"decky_host_steam_menu_hint": "按下主机上的 Steam/引导按钮",
+	"decky_host_steam_menu": "主机上的 Steam 菜单",
+	"decky_host_qam_hint": "打开主机的快速访问菜单",
+	"decky_host_qam": "快速访问主机",
+	"decky_end_game_hint": "关闭主机上的 {title}，然后结束串流。未保存的进度会丢失。",
+	"decky_end_game_confirm_title": "结束 {title}？",
+	"decky_section_about": "关于",
+	"decky_section_troubleshooting": "解决问题",
+	"decky_version_dev": "页：1{version}· 重建",
+	"decky_checking": "正在检查…",
+	"decky_check_updates": "检查更新",
+	"decky_recreate_hint": "在您的库中缺少条目，或看到多个条目吗？这样可以放回一个并删除其余的 。",
+	"decky_recreate": "重建库快捷键",
+	"decky_remove_game_shortcuts_hint": "Streams 起源于游戏在以该游戏命名的隐藏条目下运行的页面。这将删除它们；每个返回在它的下一个 Stream 上 。",
+	"decky_remove_game_shortcuts": "删除游戏快捷键",
+	"decky_force_stop_hint": "结束了一条停止响应的串流。",
+	"decky_force_stop": "强制停止",
+	"decky_trust_refused": "{host}已保存在不同的身份下。在再次信任它之前，在 app中删除它。",
+	"decky_trust_outdated": "更新客户端以请求访问",
+	"decky_client_unreachable": "无法到达客户端 — 是否仍然安装？",
+	"decky_trust_save_failed": "无法保存{host}",
+	"decky_trust_approve_toast": "批准在{host}Web 控制台中的此设备",
+	"decky_trust_denied": "{host}没有让此设备进入",
+	"decky_trust_title": "连接到{host}",
+	"decky_trust_no_identity": "这个主机没有公布身份——换成PIN.",
+	"decky_trust_open_host": "{host}接受新设备 。连接会固定它的身份，因此以后的流会沉默 。",
+	"decky_trust_needs_approval": "{host}需要让设备在串流前进入 。",
+	"decky_use_pin": "用PIN来代替…",
+	"decky_trust_request_hint": "要求{host}%s所有者在其Web 控制台中批准此设备——没有PIN可以输入。",
+	"decky_pair_wrong_pin": "错误的 PIN, 或者主机没有显示。手臂再次配对并重试 。",
+	"decky_pair_unreachable": "无法到达{host}",
+	"decky_pair_outdated": "将客户端更新为对",
+	"decky_pair_failed": "配对失败",
+	"decky_pair_intro": "在主机Web 控制台的设备页面上开始配对，然后输入它显示的PIN.",
+	"decky_boundary_title": "无法绘制此视图",
+	"decky_boundary_body": "插件击中了显示错误—— 此设备很好。从 Decky 的插件列表中重新装入，或更新插件 。",
+	"decky_waking_to_stream": "正在唤醒 {host} 以串流 {title}",
+	"decky_catalog_title": "从{host}",
+	"decky_catalog_ready": [
+		{
+			"declarations": [
+				"input count",
+				"local n = count: plural"
+			],
+			"selectors": [
+				"n"
+			],
+			"match": {
+				"n=*": "Play 菜单中已有 {count} 个可用的 Steam 游戏"
+			}
+		}
+	],
+	"decky_host_asleep": "睡着",
+	"decky_host_awake": "{host}醒来了",
+	"decky_play_stream": "串流",
+	"decky_play_stop": "停下来",
+	"decky_update_server_unreachable": "无法到达更新服务器，您在线吗？",
+	"decky_update_available_plugin": "更新可用：插件 v{current} → _ v{latest} 。",
+	"decky_update_available_client": "更新可用：客户端{version}.",
+	"decky_update_available_client_unknown": "更新可用：客户端。",
+	"decky_update_available_both": "更新可用：插件 v{current} → v{latest} + 客户端{version}.",
+	"decky_update_available_both_unknown": "更新可用：插件 v{current} → > v{latest} + 客户端。",
+	"decky_update_client_manual_note": "客户端在此安装上更新到外部 。",
+	"decky_update_client_outdated": "无法检查客户端 — 它比更新检查早。只需手动更新一次 。",
+	"decky_update_client_check_failed": "无法检查客户端更新",
+	"decky_update_dev_build": "开发建设——插件更新被禁用；客户端更新。",
+	"decky_up_to_date": "您已更新( plugin v{version} ) 。",
+	"decky_client_updated_reboot": "客户端更新——重启完成。",
+	"decky_client_updated": "客户端更新到最新版本 。",
+	"decky_client_current": "客户端已经更新 。",
+	"decky_client_manual": "此客户端在Punktfunk 外部更新 — 使用您安装的方式 。",
+	"decky_client_update_unreachable": "无法联系客户端进行更新，",
+	"decky_client_manual_command": "此客户端在Punktfunk 外部更新。运行：{command}",
+	"decky_client_update_timeout": "客户端更新超时——检查此设备并再次尝试",
+	"decky_client_update_failed": "客户端更新失败",
+	"decky_client_updating_slow": "更新客户端——这需要几分钟时间……",
+	"decky_client_updating": "更新客户端…",
+	"decky_client_update_run": "客户端更新可用({version}). 运行：{command}",
+	"decky_client_update_manual": "一个更新的客户端({version})——以您安装的方式更新它。",
+	"decky_plugin_updating": "将插件更新到 v{version} —— 确认 Decky 的提示。这需要几分钟 。",
+	"decky_plugin_update_manual": "从 Decky 更新插件 → 开发者 → 从 URL 安装插件 。",
+	"decky_launch_failed": "启动失败",
+	"decky_launch_failed_named": "启动失败 ({name})",
+	"decky_launch_failed_preset": "启动失败（“{preset}”）",
+	"decky_end_game_unresolved": "不知该怎么结束比赛",
+	"decky_trust_request_failed": "无法请求访问{host}",
+	"decky_trust_bad_fingerprint": "无法读取{host}身份，",
+	"decky_local_title": "Steam 游戏",
+	"decky_local_source_hint": "将此来源的游戏添加到你的 Steam 库，以便在此设备上游玩。",
+	"decky_local_progress": [
+		{
+			"declarations": [
+				"input count",
+				"local n = count: plural"
+			],
+			"selectors": [
+				"n"
+			],
+			"match": {
+				"n=*": "更新您的 Steam 库…{count}要玩的游戏"
+			}
+		}
+	],
+	"decky_local_gone_hint": [
+		{
+			"declarations": [
+				"input count",
+				"local n = count: plural"
+			],
+			"selectors": [
+				"n"
+			],
+			"match": {
+				"n=*": "添加到Steam的{count}游戏已不在此设备的库中。"
+			}
+		}
+	],
+	"decky_local_shared_layout_hint": "其名称与您流的游戏相同，因此它使用该流的控制器布局。"
+}

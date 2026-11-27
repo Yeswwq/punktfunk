@@ -1,0 +1,187 @@
+{
+	"browser_accept_again": "你接受后仍然会询问吗？这说明主机没有响应此类的页面：请在主机的 Web 控制台中开启 Browser streaming。Safari 只能通过 Punktfunk 服务器连接主机。",
+	"browser_accept_body": "Punktfunk 主机会对自签名证书进行签名，因此浏览器需要你先信任一次才会连接。打开链接，接受警告，然后返回。",
+	"browser_accept_done": "我答应了",
+	"browser_accept_title": "接受此主机的证书",
+	"browser_bad_signature": "主机在证书哈希上的签名无法验证",
+	"browser_bridge_unopened": "此页面的服务器无法打开与主机的连接 。在一分钟内再试一次，如果它继续发生，请检查 WebSocket 连接是否到达服务器 。",
+	"browser_cannot_decode": "此浏览器无法解码视频。在当前的 Chrome, Edge, Safari 或 Firefox 中打开此页面 。",
+	"browser_cert_no_key": "主机证书没有 P-256 键",
+	"browser_device_key": "此浏览器无法打开设备密钥。允许此站点存储数据，然后再次尝试 。",
+	"browser_dial_reaching": "寻找主机",
+	"browser_dial_starting_stream": "开始串流",
+	"browser_error_title": "出问题了",
+	"browser_gate_failed_title": "无法启动串流",
+	"browser_host_https": "一个主机是 https",
+	"browser_host_status": "主机回答{status}",
+	"browser_legacy_identity": "此主机仍在使用旧身份，浏览器无法与它配对。迁移到新身份意味着解除其其他设备的配对，重启主机，并重新配对它们。",
+	"browser_link_other_host": "链接指向的主机与此处已配对的主机不同",
+	"browser_needs_https": "此页面不在 https 地址上，因此浏览器不会从中串流。请通过 https 打开它。",
+	"browser_no_answer_title": "无答复",
+	"browser_no_attestation": "此主机未发布证明，因此已配对的浏览器无法连接它。",
+	"browser_no_plane": "此主机不提供浏览器平面",
+	"browser_not_paired_host": "这不是已配对的主机",
+	"browser_pair_again_body": "这个主机已经不再知道这个浏览器了 。它在那里没有被放过。输入它将要显示的 PIN 。",
+	"browser_pair_title_again": "再次与这个主机配对",
+	"browser_plane_off": "此主机上的浏览器串流已关闭。请在主机 Web 控制台的“Host → Settings”下开启，然后重启主机。",
+	"browser_reply_unreadable": "此页面无法读取主机发送的内容",
+	"browser_sign_in_failed": "此浏览器无法登录主机。请稍后再试。",
+	"browser_skew_hint": "更新主机，或本页，所以两者同意。",
+	"browser_skew_title": "此主机会说不同的版本",
+	"browser_too_many": "这个地址要求太多，等一下，再试一次",
+	"browser_trust_advice": "如果您在它上重新设置了，或者重设它的配置，即是预期的 。请重新删除此主机和对 。如果您没有，请在这里停止：其它东西正在该地址回答 。",
+	"browser_trust_body": "有些东西在{host}回答，但是它不能证明它是这个浏览器配对的主机 。",
+	"browser_trust_forget": "移除并重新配对",
+	"browser_udp_unreachable": "无法通过 UDP 连到主机的浏览器串流端口 {port}。请检查此设备与主机之间是否有阻断。",
+	"browser_wake_failed": "无法唤醒{host} — 此页面的服务器没有发送“ 唤醒” 包 。",
+	"browser_wake_timeout": "{host}没在醒来后一分钟内回答可能还在开始",
+	"browser_wake_unpaired": "只有与 {host} 配对的浏览器才能从此页面唤醒它。",
+	"browser_wt_refused": "浏览器拒绝了 Web Transport 会话",
+	"browser_hosts_sub_first": "添加你想要串流的主机。",
+	"browser_hosts_sub": "点击主机以串流其桌面。",
+	"browser_nav_main_a11y": "主要内容",
+	"browser_nav_console": "控制器接口",
+	"browser_nav_console_hint": "为一台电视和一台控制器所建",
+	"browser_hostcard_stream_desktop": "串流桌面",
+	"browser_hostcard_rename": "重命名( E)",
+	"browser_hostcard_rename_a11y": "名称{address}",
+	"browser_hostcard_rename_hint": "{save_key}来保存，{cancel_key}要取消的选项",
+	"browser_hostcard_wake_a11y": "唤醒{host}",
+	"browser_hostcard_stream_a11y": "串流 {host}",
+	"browser_hostcard_more_a11y": "更多用于{host}",
+	"browser_hostcard_status_waking": "醒来…",
+	"browser_hostcard_status_checking": "正在检查…",
+	"browser_hostcard_status_cert": "证书未被接受",
+	"browser_announce_hosts_a11y": [
+		{
+			"declarations": [
+				"input count",
+				"local n = count: plural"
+			],
+			"selectors": [
+				"n"
+			],
+			"match": {
+				"n=*": "{count}已知主机"
+			}
+		}
+	],
+	"browser_announce_connecting_a11y": "连接中",
+	"browser_announce_accept_a11y": "此主机的证书必须接受一次",
+	"browser_announce_connecting_to_a11y": "正在连接到{host}",
+	"browser_announce_pair_a11y": "输入此主机显示的 PIN",
+	"browser_announce_waiting_a11y": "正在等待在主机 Web 控制台中批准 {name}",
+	"browser_announce_profiles_a11y": "选择在{host}上玩的玩家",
+	"browser_announce_trust_a11y": "这不是已配对的主机",
+	"browser_announce_link_a11y": "链接请求连接到{name}",
+	"browser_announce_library_loading_a11y": "正在装入库",
+	"browser_announce_titles_a11y": [
+		{
+			"declarations": [
+				"input count",
+				"local n = count: plural"
+			],
+			"selectors": [
+				"n"
+			],
+			"match": {
+				"n=*": "{count}游戏"
+			}
+		}
+	],
+	"browser_announce_streaming_a11y": "串流",
+	"browser_announce_settings_a11y": "设置",
+	"browser_lib_running_now": "现在运行：{title}",
+	"browser_lib_title_count": [
+		{
+			"declarations": [
+				"input count",
+				"local n = count: plural"
+			],
+			"selectors": [
+				"n"
+			],
+			"match": {
+				"n=*": "{count}游戏"
+			}
+		}
+	],
+	"browser_lib_search_a11y": "搜索库",
+	"browser_lib_not_connected": "未连接到{host}",
+	"browser_lib_not_connected_this_host": "未连接到此主机",
+	"browser_lib_connect": "连接",
+	"browser_lib_load_failed_desktop": "{why}你仍然可以串流桌面。",
+	"browser_ring_menu_a11y": "快速行动",
+	"browser_ring_fullscreen": "全屏幕",
+	"browser_ring_capture_mouse": "捕获鼠标",
+	"browser_ring_release_mouse": "释放鼠标",
+	"browser_ring_stats_on": "打开",
+	"browser_ring_stats_off": "关",
+	"browser_ring_mic_off": "关",
+	"browser_ring_mic_asking": "问…",
+	"browser_ring_mic_blocked": "被浏览器屏蔽",
+	"browser_ring_mic_unsupported": "不在此浏览器中",
+	"browser_ring_menu_hint_tv": "{remote}遥控器，或{pad}在控制器上",
+	"browser_ring_menu_hint": "{keys},或{pad}在控制器上",
+	"browser_controls_open_menu_pad": "打开快速动作菜单( 控制器)",
+	"browser_controls_release_pad": "释放输入；按住断开( 控制器)",
+	"browser_stats_scale_pct_hint": "覆卷的大小，在页面的上方。",
+	"browser_resolution_window": "跟着窗子",
+	"browser_custom_size_hint": "Width × 高度以像素表示。当一个字段失去焦点时应用 。",
+	"browser_resize_stream": "跟随窗口大小调整",
+	"browser_resize_stream_hint": "当窗口在串流中途变化时重新协商尺寸。主机需要重建采集来响应，这会中断画面。",
+	"browser_video_backend": "录像机",
+	"browser_video_backend_auto": "自动",
+	"browser_video_backend_hint": "自动使用浏览器所在的 WebGPU 。一旦一个流播放，更改会等待页面重新加载 。",
+	"browser_console_mode": "控制器接口",
+	"browser_console_mode_hint": "控制器接口每个Punktfunk客户端股份，用于电视或控制器。",
+	"browser_console_mode_switch": "切换到控制器接口",
+	"browser_prefs_page_hint": "这些适用于每个主机。流设置在下一流生效 。",
+	"browser_prefs_dialog_hint": "鼠标、控制器和统计设置现在适用；其余在下一流生效。",
+	"browser_player_mouse_mode_capture_hint": "用鼠标外观点击锁定游戏的指针；{keys}释放它。",
+	"browser_player_capture_input": "发送键盘、鼠标和控制器",
+	"browser_player_capture_input_hint": "关闭时仅观看串流",
+	"browser_prefs_group_playback": "重播",
+	"browser_player_audio": "播放主机的音频",
+	"browser_prefs_group_sticks": "棍子( 棍子)",
+	"browser_player_deadzone": "坚持死区",
+	"browser_about_guide": "浏览器客户端指南",
+	"browser_prefs_reset": "重置设置",
+	"browser_prefs_reset_hint": "每个标签上的所有设置都回到默认值 。",
+	"browser_prefs_show_advanced": "显示",
+	"browser_quality_starting": "开始",
+	"browser_quality_good": "不错",
+	"browser_quality_fair": "公平( 公平)",
+	"browser_quality_poor": "穷",
+	"browser_hud_toolbar_a11y": "串流",
+	"browser_hud_quality_title": "连接质量",
+	"browser_release_mouse": "释放鼠标",
+	"browser_capture_mouse": "捕获鼠标",
+	"browser_hud_settings_a11y": "设置",
+	"browser_hud_fullscreen_a11y": "全屏幕",
+	"browser_hud_menu": "菜单",
+	"browser_mouse_captured": "鼠标已捕获——按 {keys} 释放",
+	"browser_sound_suspended": "在单击或按下密钥之前，声音关闭 。",
+	"browser_stats_a11y": "统计",
+	"browser_overlay_upload": "上传{value}",
+	"browser_overlay_audio": "音频{state}",
+	"browser_overlay_underruns": [
+		{
+			"declarations": [
+				"input count",
+				"local n = count: plural"
+			],
+			"selectors": [
+				"n"
+			],
+			"match": {
+				"n=*": "{count}运行不足"
+			}
+		}
+	],
+	"browser_overlay_carrier_ws": "载体：通过页面服务器的 WebSocket",
+	"browser_notice_no_hdr": "此浏览器无法显示HDR 视频，因此该流以 SDR 为单位 。",
+	"browser_codec_fallback": "此浏览器无法解码{from},因此流使用{to}.",
+	"browser_codec_fallback_pinned": "此浏览器无法解码{from}, 因此该流使用{to}, 忽略了视频编码设置",
+	"browser_exit_menu": "菜单，然后结束流，离开"
+}
